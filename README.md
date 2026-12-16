@@ -6,6 +6,10 @@ Four-servo robotic arm (EEZYbotARM MK1) controlled from a Digilent Basys 3 (Arti
 
 Demo video: https://youtu.be/gMjcZL63qWg
 
+## AI Disclosure:
+
+Artificial Intelligence agents were used for the version control and managment of the files for the repository. No LLM was used for the development of the project.
+
 ## Overview
 
 - Four independent 50 Hz PWM outputs with 10 µs resolution (about 0.9° per step), generated in parallel in hardware.

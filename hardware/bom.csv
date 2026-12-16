@@ -1,0 +1,11 @@
+qty,part,description,notes
+1,Digilent Basys 3,Artix-7 XC7A35T FPGA board,Powered and programmed over USB
+1,EEZYbotARM MK1 kit,3D-printed 4-DOF robotic arm,Base / shoulder / elbow / gripper
+4,SG90 or MG90S,9 g micro servo,5 V supply
+1,74LS244,Octal buffer / line driver (DIP-20),Group 1 used; group 2 disabled
+4,Resistor 1 kOhm,Pull-down on each buffer input,Keeps inputs low before the FPGA is configured
+1,Capacitor 100 nF,Ceramic decoupling capacitor,Between pins 20 and 10 of the 74LS244
+1,Capacitor 1000 uF 16 V,Electrolytic bulk capacitor,Across the 5 V servo rail
+1,5 V supply (2 A or more),Bench supply or wall adapter,Servos and buffer only
+1,Switch,On/off switch on the servo supply,Turn on after the FPGA is configured
+1,Breadboard and jumper wires,830-point breadboard,

@@ -1,0 +1,25 @@
+# Vivado project and generated files
+vivado/build/
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+*.jou
+*.log
+*.str
+*.backup.*
+
+# GHDL and simulation outputs
+*.cf
+*.o
+*.vcd
+*.ghw
+sim/edges.txt
+sim/tb_brazo
+sim/tb_waveforms
+
+# Python
+__pycache__/
